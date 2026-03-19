@@ -1,0 +1,227 @@
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 54px;
+    padding-top: 10px;
+    background-color: #1F2937;
+}
+
+.logo {
+    list-style-type: none;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+button{
+    background-color: white; /* Dark background */
+    color: black; /* White text */
+    padding: 12px; /* Space inside the button */
+    border: none; /* Remove default border */
+    border-radius: 10px; /* Rounded corners */
+    cursor: pointer; /* Change cursor to pointer on hover */
+    font-size: 16px;
+    width: 120px; /* Fixed width to ensure all buttons are same size */
+    height: 60px;
+    font-weight: bold;
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    text-decoration: none;
+    justify-content: space-between;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+a {
+    text-wrap: wrap;
+    color: white;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #111827;
+    color: white;
+    margin: 0;
+}
+
+.hero {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 10%;
+    padding-bottom: 30px;
+    gap: 40px;
+}
+
+.hero-img {
+    display: flex;
+    flex: 4;
+    justify-content: center;
+}
+
+.hero-img img{
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.image-border{
+    border: 5px solid #eee;
+    border-radius: 10px;
+    padding-top: 20px;
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex: 6;
+}
+
+.icon{
+    font-size: 30px;
+    color: white;
+    transition: transform 0.3s ease;
+    text-decoration: none;
+}
+
+.container{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 30px;
+}
+
+#hero-buttons{
+    display: flex;
+    gap: 20px;
+}
+
+.subtitle{
+    text-wrap: balance;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding-bottom: 20px;;
+}
+
+.journey-text{
+    text-align: left;
+    flex: 1;
+    min-width: 300px;
+    padding: 30px;
+    gap: 30px;
+}
+
+.horizontal{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
+/*flex-grow: 1 (Take up available empty space equally).
+     * flex-shrink: 1 (Shrink equally if needed).
+     * flex-basis: 200px (Try to start at 200px wide. If the screen is smaller than 200px, it will wrap)
+     */
+
+.skills .box{
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 220px;
+    background-color: #1F2937;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.work .box-img {
+    background-color: #1F2937;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.work .box-img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+.work .text {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.contact{
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    background-color: darkcyan;
+    padding: 20px;
+    align-items: center;
+}
+
+
+footer{
+    height: 72px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+}
+
+/* Target the first journey-text (My Journey) */
+.horizontal .journey-text:first-child {
+    flex: 2 1 400px;
+    text-align: left;
+    line-height: 1.6;
+    padding-top: 30px; /* Matches the 30px padding inside the card */
+}
+
+/* Ensure the headers themselves don't have extra default margins pushing them apart */
+.journey-text h3 {
+    margin-top: 0;
+}
+
+/* Target the second journey-text (What I Bring) */
+.horizontal .journey-text:last-child {
+    flex: 1 1 250px;
+    background-color: #1F2937;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+    height: fit-content;
+    border: 1px solid #374151; /* Subtle border for better definition */
+}
+
+/* Add some spacing to the bullet list so it looks like a nice feature list */
+.horizontal .journey-text:last-child ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
